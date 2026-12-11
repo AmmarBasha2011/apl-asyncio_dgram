@@ -1,0 +1,20 @@
+{
+  "name": "asyncio_dgram",
+  "package": "",
+  "version": "1.0.0",
+  "title": "مكتبة asyncio_dgram للغة APL",
+  "description": "مكتبة asyncio_dgram للغة APL. كلمات عربية للغة APL تلف حزمة asyncio_dgram.",
+  "entry": "asyncio_dgram_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    ""
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncio_dgram"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncio_dgram"
+}

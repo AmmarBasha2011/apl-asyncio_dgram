@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة asyncio_dgram للغة APL
 
 مكتبة asyncio_dgram للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asyncio_dgram`.
